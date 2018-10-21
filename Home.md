@@ -1,1 +1,17 @@
-Welcome to the WizNotePlus wiki!
+# WizNotePlus
+
+forked from [WizTeam/WizQTClient](https://github.com/WizTeam/WizQTClient)
+
+**为知笔记+** 项目致力于提高为知笔记跨平台客户端的可用性，以达到或者超越 Windows 平台特有客户端的水平。这个目标要求 **为知笔记+** 实现对开发者友好的插件系统，并且促进氛围良好的第三方开发者社区的建成。本项目是在遵循 GPLv3 协议的情况下由第三方开发者发起并维护，欢迎任何有意愿参与项目贡献的开发者或用户联系 altair_wei@outlook.com 。
+
+## 文档目录
+
+### 用户指南
+
+* 客户端主要特性
+* 外部编辑器配置方法
+* DevTools 帮助修改笔记样式
+
+### 开发者文档
+
+* [客户端编译步骤](客户端编译步骤.md)

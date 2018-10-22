@@ -9,7 +9,8 @@ forked from [WizTeam/WizQTClient](https://github.com/WizTeam/WizQTClient)
 ### 用户指南
 
 * 客户端主要特性
-* 外部编辑器配置方法
+* [AppImage整合入桌面环境](AppImage整合入桌面环境.md)
+* [外部编辑器配置方法](外部编辑器配置方法.md)
 * DevTools 帮助修改笔记样式
 
 ### 开发者文档

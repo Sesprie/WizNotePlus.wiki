@@ -1,0 +1,48 @@
+## 1 下载 WizNotePlus
+
+从项目下载预编译的 AppImage 包：https://github.com/altairwei/WizNotePlus/releases
+
+## 2 安装 appimaged
+
+可以使用 appimaged 提供的系统服务来将 AppImage 整合入桌面环境。
+
+下载预编译好的 appimaged ，并添加执行权限：
+
+```
+wget "https://github.com/AppImage/appimaged/releases/download/continuous/appimaged-x86_64.AppImage"
+chmod a+x appimaged-x86_64.AppImage
+```
+
+以管理员权限执行安装命令:
+
+```
+sudo ./appimaged-x86_64.AppImage --install
+```
+
+另外一种安装方式是 deb 包:
+
+```
+# Download the .deb file from https://github.com/AppImage/appimaged/releases
+sudo dpkg -i appimaged_*.deb
+systemctl --user add-wants default.target appimaged
+systemctl --user start appimaged
+```
+
+安装完成后需要注销账户重新登入。
+
+## 3 整合入桌面环境
+
+appimaged 将会把下列位置的 AppImage 注册入桌面环境，这里我们建议把 WizNote-x86_64.AppImage 放入 `~/.local/bin`：
+
+- $HOME/Downloads (or its localized equivalent, as determined by `G_USER_DIRECTORY_DOWNLOAD` in glib)
+- $HOME/.local/bin
+- $HOME/bin
+- $HOME/Applications
+- /Applications
+- /isodevice/Applications
+- /isofrom/Applications
+- /run/initramfs/isoscan/Applications
+- /run/archiso/img_dev/Applications
+- /lib/live/mount/findiso/Applications
+- /opt
+- /usr/local/bin

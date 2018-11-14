@@ -1,6 +1,6 @@
 ## 1 下载 WizNotePlus
 
-从项目下载预编译的 AppImage 包：https://github.com/altairwei/WizNotePlus/releases
+从项目下载预编译的 WizNotePlus AppImage 包：https://github.com/altairwei/WizNotePlus/releases
 
 ## 2 安装 appimaged
 

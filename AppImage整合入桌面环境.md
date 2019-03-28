@@ -8,7 +8,7 @@
 
 直接去该项目的 [Release](https://github.com/TheAssassin/AppImageLauncher/releases) 页面下载并安装对应版本软件包。
 
-#### 整合 AppImage 的方法
+### 整合 AppImage 的方法
 
 只需要运行 AppImage 包，AppImageLauncher 就会检查它是否已经整合入桌面了。如果没有，AppImageLauncher 就会弹出一个对话框询问你是要要整合 AppImage 。
 

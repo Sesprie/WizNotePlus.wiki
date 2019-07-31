@@ -11,8 +11,16 @@ forked from [WizTeam/WizQTClient](https://github.com/WizTeam/WizQTClient)
 * 客户端主要特性
 * [AppImage整合入桌面环境](AppImage整合入桌面环境)
 * [外部编辑器配置方法](外部编辑器配置方法)
-* DevTools 帮助修改笔记样式
+* [MaoXian网页剪裁插件设置](MaoXian网页剪裁插件设置)
+* [插件安装指南](插件安装指南)
 
 ### 开发者文档
 
 * [客户端编译步骤](客户端编译步骤)
+
+
+## 为知社区
+
+关注为知社区订阅号，获取最新信息：
+
+![qrcode_for_gh_wizcommunity](assets/qrcode_for_gh_wizcommunity.jpg)

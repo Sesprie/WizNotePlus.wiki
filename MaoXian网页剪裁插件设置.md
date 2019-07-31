@@ -33,3 +33,23 @@ MaoXian Web Clipper 版本必须高于 0.1.34，选择一下任一方式安装�
 6. 提交；
 
 ## 4. 剪裁效果图集
+
+### 知乎回答、专栏
+
+![Clipping_Zhihu_Answer](images/Clipping_Zhihu_Answer.png)
+
+![Clipping_Zhihu_Zhuanlan](images/Clipping_Zhihu_Zhuanlan.png)
+
+### 微博、微博文章、微博问答
+
+![Clipping_Weibo](images/Clipping_Weibo.png)
+
+![Clipping_Weibo_Article](images/Clipping_Weibo_Article.png)
+
+### 维基百科
+
+![Clipping_Wikipedia](images/Clipping_Wikipedia.png)
+
+### Read the Docs 文档
+
+![Clipping_Read_the_Docs](images/Clipping_Read_the_Docs.png)

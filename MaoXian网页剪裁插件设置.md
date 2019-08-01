@@ -1,6 +1,6 @@
 # MaoXian Web Clipper 插件使用指南
 
-## 1. 安装插件
+## 1. 安装浏览器插件
 
 MaoXian Web Clipper 版本必须高于 0.1.34，选择一下任一方式安装：
 

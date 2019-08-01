@@ -24,3 +24,5 @@ forked from [WizTeam/WizQTClient](https://github.com/WizTeam/WizQTClient)
 关注为知社区订阅号，获取最新信息：
 
 ![qrcode_for_gh_wizcommunity](assets/qrcode_for_gh_wizcommunity.jpg)
+
+如果你愿意促进社区发展，那[加入我们](加入我们)吧！

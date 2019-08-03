@@ -8,7 +8,7 @@ forked from [WizTeam/WizQTClient](https://github.com/WizTeam/WizQTClient)
 
 ### 用户指南
 
-* 客户端主要特性
+* [客户端主要特性](客户端主要特性)
 * [AppImage整合入桌面环境](AppImage整合入桌面环境)
 * [外部编辑器配置方法](外部编辑器配置方法)
 * [MaoXian网页剪裁插件设置](MaoXian网页剪裁插件设置)
